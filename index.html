@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>AdvanceCss</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <div class="container">
+
+            <h1>Advanced CSS Functions Showcase</h1>
+
+            <hr>
+
+            <h2>1. Color Functions</h2>
+
+            <hr>
+
+            <p>Dynamically manipulate colors directly in CSS. Here we use
+                <span>color-mix().</span></p>
+
+            <div class="boxcolor">
+
+                <div class="bluebox">
+                    Base: #3498db
+                </div>
+
+                <div class="blueebox">
+                    <span>color-mix(..., white 30%)</span>
+                </div>
+            </div>
+
+            <h2>2. Math Functions</h2>
+
+            <hr>
+
+            <p>Perform calculations for sizes, lengths, and more. Here
+                we use <span>calc()</span> and
+                <span>clamp()</span>.</p>
+
+            <div class="mathbox">
+                <span>My width is calc(100% - 100px)</span>
+            </div>
+
+            <p class="greentext">
+                My font size is responsive using <span>clamp().</span> Resize
+                your browser!
+            </p>
+
+            <h2>3. Transformation Functions</h2>
+
+            <hr>
+
+            <p>Move, rotate, and scale elements. Hover over the boxes below.</p>
+
+            <div class="transform-function">
+
+                <div class="transform-translate">Translate</div>
+                <div class="transform-rotate">Rotate</div>
+                <div class="transform-scale">Scale</div>
+                <div class="transform-combo">Combo</div>
+            </div>
+
+            <h2>5. Filter Functions</h2>
+            <hr>
+            <p>Apply graphical effects like blur, grayscale, and sepia.
+                Hover to see the original.</p>
+
+            <div class="images">
+
+                <img class="blur"
+                    src="https://www.nylabone.com/-/media/project/oneweb/nylabone/images/dog101/10-intelligent-dog-breeds/poodle-on-grass.jpg"
+                    alt="Cat">
+                    
+                <img class="gray"
+                    src="https://www.nylabone.com/-/media/project/oneweb/nylabone/images/dog101/10-intelligent-dog-breeds/golden-retriever-tongue-out.jpg?h=430&w=710&hash=7FEB820D235A44B76B271060E03572C7"
+                    alt="Dog">
+
+                <img class="sepia"
+                    src="https://www.nylabone.com/-/media/project/oneweb/nylabone/images/dog101/10-intelligent-dog-breeds/german-shepherd.jpg"
+                    alt="Dog">
+
+            </div>
+            <h2>6. Gradient Functions</h2>
+
+            <hr>
+
+            <p>Create smooth transitions between two or more specified
+                colors.</p>
+            <div class="gradients">
+
+                <div class="linear">Linear</div>
+                <div class="radial">Radial</div>
+                <div class="conic">Conic</div>
+            </div>
+
+            <h2>7. String & Attribute Functions</h2>
+
+            <hr>
+            <p>Use element attributes directly in your CSS, perfect for
+                tooltips.</p>
+            <p class="highlight"
+                data-message="This text uses the attr() function!">
+                Hover over this highlighted text to see the attr() function in
+                action.
+            </p>
+
+        </div>
+
+    </body>
+</html>

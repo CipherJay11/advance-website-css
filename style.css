@@ -1,0 +1,197 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#ececec;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 25px;
+}
+
+.container{
+    width:80%;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+}
+
+h1{
+    color: #333333;
+    margin: 30px;
+}
+
+h2{
+    color: #333333;
+    margin: 30px;
+}
+
+p{
+    color: #333333;
+    font-size: 16px;
+    margin: 16px 0px;
+}
+
+span{
+    background-color: #e9ecef;
+    font: 13px monospace;
+    padding: 2px 6px;
+}
+
+.boxcolor{
+    display: flex;
+    gap: 25px;
+    margin: 25px;
+}
+
+.bluebox{
+    background-color: #3498db;
+    padding: 30px;
+    color: #ffffff;
+    width: 30%;
+}
+
+.blueebox{
+    background-color: blue;
+    padding: 30px;
+    width: 30%;
+}
+
+.mathbox{
+    width: 712px;
+    height: 87px;
+    background-color: #e74c3c;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    /* justify-content: center; */
+}
+
+
+.greentext{
+    font-size: clamp(1rem, 4vw, 2.5rem);
+    text-align: center;
+    color: #27ae60;
+    margin: 36px 0px;
+
+
+}
+
+.transform-function{
+    display: flex;
+    gap: 15px;
+    margin: 15px;
+    /* background-color: #9b59b6; */
+
+}
+
+.transform{
+    background-color: #9b59b6;
+    color: #ffffff;
+    width: 15%;
+    text-align: center;
+    transition: 1;
+}
+
+.translate:hover{
+    transform: scale(20px, -10px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.images{
+    display: flex;
+    gap: 20px;
+    margin: 20px;
+}
+
+.images img{
+    width: 30%;
+    height: 250px;
+    transition: 0.5s;
+}
+
+.blur{
+    filter: blur(5px);
+}
+
+.blur:hover{
+    filter: blur(0);
+}
+
+.gray{
+    filter: grayscale(100%);
+}
+
+.gray:hover{
+    filter: grayscale(0);
+}
+
+
+.sepia{
+    filter: sepia(100%);
+}
+
+.sepia:hover{
+    filter: sepia(0);
+    /* filter: ; */
+}
+
+.gradients{
+    display: flex;
+    gap: 15px;
+    margin: 20px;
+}
+
+.gradients div{
+    width: 30%;
+    padding: 40px;
+    color: white;
+    text-align: center;
+}
+
+.linear{
+    background: linear-gradient(to right, blue, cyan);
+}
+
+.radial{
+    background: radial-gradient(circle, green, lime);
+}
+
+.conic{
+    background: conic-gradient(orange, red, orange);
+}
+
+.highlight{
+    position: relative;
+    display: inline-block;
+    text-decoration: underline;
+}
+
+.highlight:hover::after{
+    content: attr(data-message);
+    position: absolute;
+    left: 0;
+    bottom: 25px;
+    background-color: black;
+    color: white;
+    padding: 8px;
+    width: 220px;
+}
+
